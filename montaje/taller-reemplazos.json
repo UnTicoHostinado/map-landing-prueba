@@ -1,0 +1,74 @@
+{
+ "carta.js": [
+  [
+   "{id:\"taller\",nombre:\"Taller\",lugar:\"Valle de El General\",lo:-83.7098,la:9.271,tipo:\"nubes\",sub:\"Arte\"}",
+   "{id:\"taller\",nombre:\"Taller de Refrigeración de Gargantas\",lugar:\"Valle de El General\",lo:-83.7098,la:9.271,tipo:\"nubes\",puerta:true,sub:\"Cantinas\",frase:\"Aquí se atienden gargantas secas. Las cantinas de MAP están en su propio mapa.\",link:\"https://www.mapradiocr.com/cantinas/\"}"
+  ],
+  [
+   "T.filter(t=>t.tipo===\"nubes\").forEach(t=>{t.puffs=[]",
+   "T.filter(t=>t.tipo===\"nubes\"&&!t.puerta).forEach(t=>{t.puffs=[]"
+  ],
+  [
+   "b.className=\"marca\"+(t.tipo===\"nubes\"?\" nube\":\"\")",
+   "b.className=\"marca\"+(t.tipo===\"nubes\"&&!t.puerta?\" nube\":\"\")"
+  ],
+  [
+   "${t.tipo===\"nubes\"?\"Zona de nubes\":\"Sintonizar señal\"}",
+   "${t.puerta?\"Abrir la ficha\":t.tipo===\"nubes\"?\"Zona de nubes\":\"Sintonizar señal\"}"
+  ],
+  [
+   "<small>${t.tipo===\"nubes\"?\"nubes · sin cartografiar\":t.frec+\" kHz\"}</small>",
+   "<small>${t.puerta?t.sub:t.tipo===\"nubes\"?\"nubes · sin cartografiar\":t.frec+\" kHz\"}</small>"
+  ],
+  [
+   "aviso(fija.tipo===\"nubes\"?`Retorno a ${g}°: ${fija.nombre}. Zona de nubes`",
+   "aviso(fija.puerta?`Señal a ${g}°: ${fija.nombre}. Toque la marca`:fija.tipo===\"nubes\"?`Retorno a ${g}°: ${fija.nombre}. Zona de nubes`"
+  ],
+  [
+   "if(t.tipo===\"nubes\"){ sonar(\"nubes\",.9); nivelEstatica(.05,.3); aviso(AV.nube); }",
+   "if(t.tipo===\"nubes\"&&!t.puerta){ sonar(\"nubes\",.9); nivelEstatica(.05,.3); aviso(AV.nube); }"
+  ],
+  [
+   "  if(t.tipo===\"nubes\"){\n    f.innerHTML=cab+`<div class=\"ficha-cuerpo\"><div class=\"nube-arte\">NUBES</div>",
+   "  if(t.puerta){\n    f.innerHTML=cab+`<div class=\"ficha-cuerpo\" style=\"grid-template-columns:minmax(0,1fr)\"><div class=\"ficha-texto\"><h2>${t.nombre}</h2><p class=\"sub\">${t.sub} · ${t.lugar}</p>\n      <p class=\"frase\">${t.frase}</p>\n      <div class=\"ficha-acciones\"><a class=\"btn lleno\" href=\"${t.link}\" target=\"_blank\" rel=\"noopener\">Ir al mapa de cantinas</a></div></div></div>`;\n  } else if(t.tipo===\"nubes\"){\n    f.innerHTML=cab+`<div class=\"ficha-cuerpo\"><div class=\"nube-arte\">NUBES</div>"
+  ],
+  [
+   "`<p class=\"fr\">Zona de nubes. Señal en preparación.</p>`",
+   "t.puerta?`<p class=\"fr\">${t.frase}</p>`:`<p class=\"fr\">Zona de nubes. Señal en preparación.</p>`"
+  ]
+ ],
+ "plana.html": [
+  [
+   "{id:\"taller\",nombre:\"Taller\",lugar:\"Valle de El General\",lo:-83.7098,la:9.271,tipo:\"nubes\",sub:\"Arte\"}",
+   "{id:\"taller\",nombre:\"Taller de Refrigeración de Gargantas\",lugar:\"Valle de El General\",lo:-83.7098,la:9.271,tipo:\"nubes\",puerta:true,sub:\"Cantinas\",frase:\"Aquí se atienden gargantas secas. Las cantinas de MAP están en su propio mapa.\",link:\"https://www.mapradiocr.com/cantinas/\"}"
+  ],
+  [
+   "b.className=\"marca\"+(t.tipo===\"nubes\"?\" nube\":\"\")",
+   "b.className=\"marca\"+(t.tipo===\"nubes\"&&!t.puerta?\" nube\":\"\")"
+  ],
+  [
+   "${t.tipo===\"nubes\"?\"Zona de nubes\":\"Sintonizar señal\"}",
+   "${t.puerta?\"Abrir la ficha\":t.tipo===\"nubes\"?\"Zona de nubes\":\"Sintonizar señal\"}"
+  ],
+  [
+   "<small>${t.tipo===\"nubes\"?\"sin cartografiar\":t.frec+\" kHz\"}</small>",
+   "<small>${t.puerta?t.sub:t.tipo===\"nubes\"?\"sin cartografiar\":t.frec+\" kHz\"}</small>"
+  ],
+  [
+   "aviso(fija.tipo===\"nubes\"?`Retorno a ${g}°: ${fija.nombre}. Zona de nubes`",
+   "aviso(fija.puerta?`Señal a ${g}°: ${fija.nombre}. Toque la marca`:fija.tipo===\"nubes\"?`Retorno a ${g}°: ${fija.nombre}. Zona de nubes`"
+  ],
+  [
+   "if(t.tipo===\"nubes\"){ sonar(\"nubes\",.9); nivelEstatica(.05,.3); aviso(AV.nube); }",
+   "if(t.tipo===\"nubes\"&&!t.puerta){ sonar(\"nubes\",.9); nivelEstatica(.05,.3); aviso(AV.nube); }"
+  ],
+  [
+   "  if(t.tipo===\"nubes\"){\n    f.innerHTML=cab+`<div class=\"ficha-cuerpo\"><div class=\"nube-arte\">NUBES</div>",
+   "  if(t.puerta){\n    f.innerHTML=cab+`<div class=\"ficha-cuerpo\" style=\"grid-template-columns:minmax(0,1fr)\"><div class=\"ficha-texto\"><h2>${t.nombre}</h2><p class=\"sub\">${t.sub} · ${t.lugar}</p>\n      <p class=\"frase\">${t.frase}</p>\n      <div class=\"ficha-acciones\"><a class=\"btn lleno\" href=\"${t.link}\" target=\"_blank\" rel=\"noopener\">Ir al mapa de cantinas</a></div></div></div>`;\n  } else if(t.tipo===\"nubes\"){\n    f.innerHTML=cab+`<div class=\"ficha-cuerpo\"><div class=\"nube-arte\">NUBES</div>"
+  ],
+  [
+   "`<p class=\"fr\">Zona de nubes. Señal en preparación.</p>`",
+   "t.puerta?`<p class=\"fr\">${t.frase}</p>`:`<p class=\"fr\">Zona de nubes. Señal en preparación.</p>`"
+  ]
+ ]
+}
