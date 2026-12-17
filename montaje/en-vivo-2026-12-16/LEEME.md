@@ -32,6 +32,11 @@ Al final de la página sale la sección «Radiogramas» con wpDiscuz, igual que 
 La pone el snippet «MAP · Radiogramas en Grandes Éxitos Vol. 1 (activo)» (WPCode 23712). Este snippet se queda ACTIVO.
 Código: montaje/wpcode-grandes-exitos-radiogramas.php.
 
+## Carta: aria-hidden (revisión de Gemini)
+La placa de lecturas de la carta (Lat, Lon, Frec, Alt, Marc.) tiene aria-hidden="true", en la portada y en plana.html.
+Los NOTAM duplicados ya tenían aria-hidden y tabindex="-1" desde antes.
+Se hizo con el snippet 23710, con código nuevo (montaje/wpcode-carta-aria.php). Ya desactivado.
+
 ## Cuidado
 - montaje/archivo-2027.zip lleva solo el último archivo instalado. No es el paquete completo.
 - montaje/carta-2027.zip es del 1 de noviembre. Los archivos de la carta en vivo son más nuevos. No se debe reinstalar.
