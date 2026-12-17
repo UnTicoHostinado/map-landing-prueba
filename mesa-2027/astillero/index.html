@@ -527,6 +527,19 @@ button.ap-boton{font:700 12px var(--ar-rot);letter-spacing:.16em;text-transform:
 .as #ct-form .ct-sec__cab{margin-bottom:4px}
 .as #ct-form{margin-bottom:24px}
 
+/* diagramado editorial (17 dic): títulos en una línea, textos y frases a todo el ancho */
+.as .ct-sec__cab{max-width:none}
+.as .ct-sec__cab h2{white-space:nowrap;font-size:clamp(40px,8.6vw,104px)}
+.as .ct-sec__intro,.as-cab__txt{max-width:none;font:300 clamp(19px,2.3vw,27px)/1.5 var(--ar-txt);color:var(--ar-tinta)}
+.as-lema{max-width:none;font-size:clamp(40px,7.4vw,92px);line-height:.92}
+.as-lema span{display:block}
+@media (min-width:561px){.as-lema span{white-space:nowrap}}
+.as-remate{max-width:none;margin-top:30px;font-size:clamp(36px,6.4vw,80px);line-height:.95}
+.as-datos,.as-trato{max-width:none}
+.as-datos li,.as-trato li{font-size:clamp(18px,1.9vw,22px)}
+.as-entrada{text-align:center;margin-top:44px}
+.as .ct-sala{align-items:center}
+@media (max-width:560px){.as .ct-sec__cab h2{font-size:9.4vw}}
 </style>
 </style>
 
@@ -597,7 +610,6 @@ button.ap-boton{font:700 12px var(--ar-rot);letter-spacing:.16em;text-transform:
         <div class="ct-pantalla__reposo"><span>Sala de proyección</span><b>Elegí un rollo</b></div>
       </div>
       <div class="ct-sala__lista">
-        <h3 class="ct-h3">Producciones</h3>
         <ol class="ct-prod">
           <li><span class="ct-prod__a">2014</span><div><b>4 Historias de Patineta</b><i>Corto documental</i></div><button type="button" class="ct-proy" data-yt="i5xr9GPTt6c" data-titulo="4 Historias de Patineta" aria-label="Proyectar 4 Historias de Patineta">▸</button></li>
           <li><span class="ct-prod__a">2018</span><div><b>RUIDO</b><i>Documental · selección oficial del Festival Internacional de Cine de Costa Rica</i></div><button type="button" class="ct-proy" data-yt="_g5LaE4DjVA" data-titulo="RUIDO" aria-label="Proyectar RUIDO">▸</button></li>
