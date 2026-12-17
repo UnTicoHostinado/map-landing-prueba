@@ -1,0 +1,40 @@
+/* MAP 2027 · página «El Astillero» (aprobada el 16 de diciembre de 2026). Se suma a archivo.css; usa sus piezas .ct- de Contacto. */
+.as-cab{border-bottom:0}
+.as-cab h1{font-size:clamp(56px,14vw,168px)}
+.as-cab__txt{margin:26px 0 0;max-width:58ch;font:300 clamp(18px,2vw,21px)/1.6 var(--ar-txt);color:var(--ar-tinta)}
+.as-lema{margin:34px 0 0;padding:22px 0 0;border-top:1px dotted var(--ar-linea);font:400 clamp(30px,4.4vw,54px)/1 var(--ar-tit);letter-spacing:.02em;max-width:22ch}
+.as-lema span{display:block;color:var(--ar-acento)}
+.as-actos{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ar-tinta);border-bottom:2px solid var(--ar-tinta)}
+.as-actos li{display:flex;flex-direction:column;gap:6px;padding:18px 16px 20px;border-left:1px dotted var(--ar-linea)}
+.as-actos li:first-child{border-left:0;padding-left:0}
+.as-actos span{font:700 11px var(--ar-rot);letter-spacing:.16em;color:var(--ar-gris)}
+.as-actos b{font:400 clamp(30px,3.6vw,44px)/1 var(--ar-tit);letter-spacing:.02em}
+@media (max-width:700px){.as-actos{grid-template-columns:repeat(2,minmax(0,1fr))}.as-actos li:nth-child(3){border-left:0;padding-left:0}.as-actos li:nth-child(n+3){border-top:1px dotted var(--ar-linea)}}
+.as-remate{margin:26px 0 0;font:400 clamp(28px,3.4vw,40px)/1.05 var(--ar-tit);letter-spacing:.02em;max-width:30ch}
+.as-datos{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--ar-linea);max-width:72ch}
+.as-datos li{padding:14px 0 14px 28px;border-bottom:1px dotted var(--ar-linea);font-size:18px;line-height:1.55;position:relative}
+.as-datos li::before{content:"▸";position:absolute;left:4px;top:14px;color:var(--ar-acento)}
+.as-datos b{font-weight:600}
+.as-entrada{margin:30px 0 0;font:700 12px var(--ar-rot);letter-spacing:.14em;text-transform:uppercase;color:var(--ar-acento)}
+.as-entrada + .ct-sala{margin-top:16px}
+.as-trato{list-style:none;margin:28px 0 0;padding:0;counter-reset:as;border-top:1px solid var(--ar-linea);max-width:72ch}
+.as-trato li{counter-increment:as;display:grid;grid-template-columns:3.4rem minmax(0,1fr);gap:0 14px;padding:14px 0;border-bottom:1px dotted var(--ar-linea);font-size:18px;line-height:1.55}
+.as-trato li::before{content:counter(as,decimal-leading-zero);font:700 12px/1.9 var(--ar-rot);letter-spacing:.1em;color:var(--ar-gris)}
+.as-trato__no{background:var(--ar-tinta);color:var(--ar-papel);padding-left:14px!important;padding-right:14px!important}
+.as-trato__no::before{color:var(--ar-acento)!important}
+.as #ct-form .ct-sec__cab{margin-bottom:4px}
+.as #ct-form{margin-bottom:24px}
+
+/* diagramado editorial (17 dic): títulos en una línea, textos y frases a todo el ancho */
+.as .ct-sec__cab{max-width:none}
+.as .ct-sec__cab h2{white-space:nowrap;font-size:clamp(40px,8.6vw,104px)}
+.as .ct-sec__intro,.as-cab__txt{max-width:none;font:300 clamp(19px,2.3vw,27px)/1.5 var(--ar-txt);color:var(--ar-tinta)}
+.as-lema{max-width:none;font-size:clamp(40px,7.4vw,92px);line-height:.92}
+.as-lema span{display:block}
+@media (min-width:561px){.as-lema span{white-space:nowrap}}
+.as-remate{max-width:none;margin-top:30px;font-size:clamp(36px,6.4vw,80px);line-height:.95}
+.as-datos,.as-trato{max-width:none}
+.as-datos li,.as-trato li{font-size:clamp(18px,1.9vw,22px)}
+.as-entrada{text-align:center;margin-top:44px}
+.as .ct-sala{align-items:center}
+@media (max-width:560px){.as .ct-sec__cab h2{font-size:9.4vw}}

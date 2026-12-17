@@ -1,0 +1,21 @@
+# Lo que está en vivo en mapradiocr.com · 16 de diciembre de 2026
+
+Archivos instalados hoy en el sitio, para tenerlos guardados.
+
+## Carpeta «tema» (van en el tema hijo)
+- page-astillero.php · página nueva «El Astillero» (mapradiocr.com/astillero, página 23709)
+- page-contacto.php · «Contacto» sin la sección del Astillero
+- page-serie-map.php · el botón «Patrocinar la temporada 2» lleva a /astillero/
+
+## Carpeta «archivo» (van en /wp-content/uploads/2026/archivo/)
+- astillero.css
+- astillero.js
+
+## La carta
+El panel «Astillero» se cambió con el snippet de un solo uso «MAP · El Astillero en la carta (una vez)» (WPCode 23710, desactivado).
+Su código está en montaje/wpcode-astillero-carta.php.
+
+## Cuidado
+- montaje/archivo-2027.zip lleva solo el último archivo instalado. No es el paquete completo.
+- montaje/carta-2027.zip es del 1 de noviembre. Los archivos de la carta en vivo son más nuevos. No se debe reinstalar.
+- map-archivo.php y archivo.css en vivo también son más nuevos que los de los paquetes de noviembre.
