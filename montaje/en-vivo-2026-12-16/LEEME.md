@@ -37,6 +37,12 @@ La placa de lecturas de la carta (Lat, Lon, Frec, Alt, Marc.) tiene aria-hidden=
 Los NOTAM duplicados ya tenían aria-hidden y tabindex="-1" desde antes.
 Se hizo con el snippet 23710, con código nuevo (montaje/wpcode-carta-aria.php). Ya desactivado.
 
+## Carta: Taller de Refrigeración de Gargantas (17 de diciembre de 2026)
+La zona de nubes «Taller» pasó a ser la marca «Taller de Refrigeración de Gargantas»: sin nubes, tema «Cantinas», frase «Aquí se atienden gargantas secas. Las cantinas de MAP están en su propio mapa.» y botón «Ir al mapa de cantinas» (https://www.mapradiocr.com/cantinas/).
+En el código la marca lleva puerta:true. Cambió carta.js (9 cambios) y plana.html (8 cambios). La portada carga carta.js?v=20261217a.
+El cortafuegos de Cloudflare bloquea guardar en WPCode un snippet con código de la carta adentro. Por eso la lista de cambios vive en montaje/taller-reemplazos.json y el snippet 23710 la descarga (código: montaje/wpcode-carta-taller.php). Ya desactivado.
+Copias en el sitio: carta.js.antes-taller, plana.html.antes-taller y la meta _map_elementor_antes_taller de la portada.
+
 ## Cuidado
 - montaje/archivo-2027.zip lleva solo el último archivo instalado. No es el paquete completo.
 - montaje/carta-2027.zip es del 1 de noviembre. Los archivos de la carta en vivo son más nuevos. No se debe reinstalar.
