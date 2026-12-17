@@ -15,6 +15,11 @@ Archivos instalados hoy en el sitio, para tenerlos guardados.
 El panel «Astillero» se cambió con el snippet de un solo uso «MAP · El Astillero en la carta (una vez)» (WPCode 23710, desactivado).
 Su código está en montaje/wpcode-astillero-carta.php.
 
+## El pie
+El enlace «El Astillero» se puso en el pie con el snippet de un solo uso «MAP · El Astillero en el pie (una vez)» (WPCode 23711, desactivado).
+Cambió map-archivo.php (tema hijo, sirve a todas las páginas del archivo) y clasica/index.html. Código: montaje/wpcode-astillero-pie.php.
+Copias en el sitio: map-archivo.php.antes-astillero y clasica/index.html.antes-pie.
+
 ## Cuidado
 - montaje/archivo-2027.zip lleva solo el último archivo instalado. No es el paquete completo.
 - montaje/carta-2027.zip es del 1 de noviembre. Los archivos de la carta en vivo son más nuevos. No se debe reinstalar.
