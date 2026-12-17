@@ -20,6 +20,12 @@ El enlace «El Astillero» se puso en el pie con el snippet de un solo uso «MAP
 Cambió map-archivo.php (tema hijo, sirve a todas las páginas del archivo) y clasica/index.html. Código: montaje/wpcode-astillero-pie.php.
 Copias en el sitio: map-archivo.php.antes-astillero y clasica/index.html.antes-pie.
 
+## El pie, paso 2
+«Privacidad · Términos» quedó a la par de «MAP — 2016 ⚡», y «El Astillero» en amarillo (#FFC83D), en negrita.
+Se hizo con el mismo snippet 23711, con código nuevo (montaje/wpcode-astillero-pie-2.php). Ya desactivado.
+Es un estilo en línea que map-archivo.php agrega después de archivo.css, y un bloque de estilo al final de clasica/index.html.
+Copias en el sitio: map-archivo.php.antes-pie-2 y clasica/index.html.antes-pie-2.
+
 ## Cuidado
 - montaje/archivo-2027.zip lleva solo el último archivo instalado. No es el paquete completo.
 - montaje/carta-2027.zip es del 1 de noviembre. Los archivos de la carta en vivo son más nuevos. No se debe reinstalar.
