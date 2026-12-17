@@ -26,6 +26,12 @@ Se hizo con el mismo snippet 23711, con código nuevo (montaje/wpcode-astillero-
 Es un estilo en línea que map-archivo.php agrega después de archivo.css, y un bloque de estilo al final de clasica/index.html.
 Copias en el sitio: map-archivo.php.antes-pie-2 y clasica/index.html.antes-pie-2.
 
+## Comentarios en Grandes Éxitos Vol. 1
+La página de autores (página 23067, /grandes-exitos-vol-1-autores/) tiene los comentarios abiertos.
+Al final de la página sale la sección «Radiogramas» con wpDiscuz, igual que en las entradas.
+La pone el snippet «MAP · Radiogramas en Grandes Éxitos Vol. 1 (activo)» (WPCode 23712). Este snippet se queda ACTIVO.
+Código: montaje/wpcode-grandes-exitos-radiogramas.php.
+
 ## Cuidado
 - montaje/archivo-2027.zip lleva solo el último archivo instalado. No es el paquete completo.
 - montaje/carta-2027.zip es del 1 de noviembre. Los archivos de la carta en vivo son más nuevos. No se debe reinstalar.
